@@ -1464,3 +1464,10 @@ later windows give up most of the edge. Keep 013 open→close as is. Registry: 7
 Trigger: SPY and TLT both close < −1 trailing-60d sd on day t; trade from t+1 open, 50/50 SPY+TLT, 0.75bp/side.
 Short next open→close −0.1 / +0.7 (44 / 32 events); short t+1 open → t+3 close −1.1 / −0.4; control (joint rally → long
 next day) −1.2 / 0.0. No continuation after joint selloffs. Dead. Registry: 730.
+
+## 386 — Anomaly-driven demand at month start: value vs growth ETFs (experiments/386_anomaly_month_start.py)  ·  2026-12-01
+Source: "Anomaly-Driven Demand" (2026): factor funds buy their long legs in the first trading days of the month,
+open→close. Equal-dollar value−growth spread, open→close, 1bp/side. IWD−IWF first 2 days −0.7 / −0.5; IWN−IWO first 2 days
++0.6 / +0.3 (other days have the same mean, +1.2bp); IWN−IWO first day +1.8 / −0.4. No month-start value bid visible at
+ETF level. Dead. (Related, also seen: Harvey-Mazzoleni-Melone NBER w33554 on calendar/threshold rebalancing = our
+013/253.) Registry: 733.
