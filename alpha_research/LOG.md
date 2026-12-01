@@ -1452,3 +1452,10 @@ placebo month starts +0.6 / +0.5. Dead. (LOG 114 stays parked — needs index-wi
 ## New-idea round (378-383)  ·  2026-11-21
 MSCI review windows (weak), target-date January reset, Friday de-risking, Social Security Wednesdays, IRA deadline,
 SPY dividend reinvestment — all dead/weak. Registry: 722.
+
+## 384 — Month-end move by time of day (BACKLOG 166; experiments/384_month_end_intraday.py)  ·  2026-12-01
+013 signal (−sign(SPY MTD − TLT MTD), last trading day), HistData SPX CFD 1-min, 2010-14 train / 2015-22 valid, 1bp
+round trip per window. Train/valid t: full session (control) +0.6 / +1.8 (+5.8 / +15.8bp); 09:30→12:30 −0.3 / +1.4;
+12:30→15:00 −0.6 / +1.3; 15:00→15:59 +1.4 / −0.3; 15:30→15:59 +0.8 / +1.1. The 2015-22 edge is spread across the
+session, not concentrated at the close; the strong last hour seen in 2023-26 (013c) is not a stable feature. Shorter,
+later windows give up most of the edge. Keep 013 open→close as is. Registry: 727.

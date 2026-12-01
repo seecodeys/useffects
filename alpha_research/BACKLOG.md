@@ -38,7 +38,7 @@
 - [x] 155 Strategy-catalog sourcing (Quantpedia; thin)
 - [x] 165 Mid-month payday — dead.
 - [x] 013f AGG bond leg — weaker, same sign.  - [x] 013g SPY−TLT pair — survived holdout.
-- [ ] 166 Month-end flow in the closing auction: does 013's edge concentrate at the close? Use Yahoo 1h bars to split
+- [x] 166 (done as 384 on SPX CFD 2010-22: no last-hour concentration) Month-end flow in the closing auction: does 013's edge concentrate at the close? Use Yahoo 1h bars to split
       descriptive 2023-26 only (holdout-era → descriptive) — already seen in 013c (last hour 81% hit); skip unless new data.
 - [x] 176 Quarter-end bank balance-sheet (TLT) — dead.
 - [x] 177 Tax-deadline flows — weak.
@@ -343,3 +343,4 @@ is an opening-print artifact (015). New tests use prior-close information only.
 - [x] 380 Friday de-risking (agent) — dead.
 - [x] 382 IRA deadline flows (agent) — dead.
 - [x] 383 SPY dividend reinvestment (agent) — dead.
+- [x] 384 Month-end intraday timing on SPX CFD (BACKLOG 166) — spread through the day; last hour not special pre-2023. Dead as a timing refinement.
