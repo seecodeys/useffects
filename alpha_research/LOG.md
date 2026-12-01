@@ -1459,3 +1459,8 @@ round trip per window. Train/valid t: full session (control) +0.6 / +1.8 (+5.8 /
 12:30→15:00 −0.6 / +1.3; 15:00→15:59 +1.4 / −0.3; 15:30→15:59 +0.8 / +1.1. The 2015-22 edge is spread across the
 session, not concentrated at the close; the strong last hour seen in 2023-26 (013c) is not a stable feature. Shorter,
 later windows give up most of the edge. Keep 013 open→close as is. Registry: 727.
+
+## 385 — Risk-parity deleveraging after a joint stock-bond selloff (experiments/385_risk_parity_delever.py)  ·  2026-12-01
+Trigger: SPY and TLT both close < −1 trailing-60d sd on day t; trade from t+1 open, 50/50 SPY+TLT, 0.75bp/side.
+Short next open→close −0.1 / +0.7 (44 / 32 events); short t+1 open → t+3 close −1.1 / −0.4; control (joint rally → long
+next day) −1.2 / 0.0. No continuation after joint selloffs. Dead. Registry: 730.

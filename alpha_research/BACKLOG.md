@@ -344,3 +344,4 @@ is an opening-print artifact (015). New tests use prior-close information only.
 - [x] 382 IRA deadline flows (agent) — dead.
 - [x] 383 SPY dividend reinvestment (agent) — dead.
 - [x] 384 Month-end intraday timing on SPX CFD (BACKLOG 166) — spread through the day; last hour not special pre-2023. Dead as a timing refinement.
+- [x] 385 Risk-parity deleveraging after joint stock-bond selloff — dead.
