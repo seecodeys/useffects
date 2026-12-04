@@ -366,3 +366,4 @@ is an opening-print artifact (015). New tests use prior-close information only.
 - [x] 402 Australia FY-end (EWA-SPY June/July) — dead.
 - [x] 403 RRSP (EWC) / ISA (EWU) contribution-deadline seasons — dead.
 - [x] 404 European dividend-season FX repatriation (FXE/FXB) — dead.
+- [x] 405 Turnover-cost re-score of 389-404 (lib.register_turnover added) — no change in verdicts.

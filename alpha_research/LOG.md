@@ -1563,3 +1563,15 @@ both vanish after 2015. **Dead.**
 ## 404 — European dividend-season FX repatriation (short FXE/FXB, Apr 15 to May 31)  ·  2026-12-04
 E1 short FXE over Apr15-May31: train t −0.4 / valid t −1.6. B1 short FXB: −1.2 / −0.7. E2 short FXE in May: +0.7 / −0.8. **Dead.** There is no visible seasonal
 EUR/GBP selling from dividend repatriation.
+
+## 405 — Re-score of today's multi-day calendar tests (389-404) with turnover-based costs  ·  2026-12-04
+**Cost-convention issue found:** `lib.register`/`evaluate` charge 2×cost on every held day, which is meant for one-day open→close trades.
+Experiments 389, 390, 392 and 394-404 used it for k-day close→close windows, so their costs were overstated by the window length.
+PROTOCOL asks for turnover costs on multi-day holds. All 35 variants were re-run with the same positions and pre-specified rules, charging the round trip once per window
+(registered as `<exp>__turnover`). A first pass had a sign bug: it passed a pre-netted series to register, so shorts flipped. Those 35 rows were deleted from
+the registry as a code error, not real tests, and re-registered correctly.
+Result: **no gate pass; every verdict stands.** The best rows still fail:
+389 V3 long IWM Dec days 13-17 (train t +2.46 / valid t +0.89); 401 J2 short EWJ−SPY last 2 Mar/Sep sessions (+0.30 / +2.62); 395 G3 short GLD late Nov (−0.98 / +2.23).
+New `lib.register_turnover()` (round trip charged at window entry) is to be used for all future multi-day window tests.
+Earlier experiments (before 387) mostly used backtest_weights or pre-netted per-event series; the 280-era month-end tests used
+3-session windows with 0.5bp, so their overstatement was small, and none of their verdicts hinge on cost.

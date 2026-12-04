@@ -135,6 +135,17 @@ def register(experiment, variant, pos, ret, cost_bp=0.5, notes=""):
     return row
 
 
+def register_turnover(experiment, variant, pos, ret, cost_bp=0.5, notes=""):
+    """register() for MULTI-DAY close->close windows: register()/evaluate() charge 2*cost_bp on EVERY held day
+    (right for one-day open->close trades, far too harsh for k-day holds). Here the round trip (2*cost_bp per unit)
+    is charged once, on each window's entry day. pos must be known before the day whose return it earns."""
+    pos = pos.reindex(ret.index).fillna(0.0)
+    entry = (pos != 0) & (pos != pos.shift(1).fillna(0.0))
+    ret_eff = np.sign(pos) * ret.fillna(0.0) - entry.astype(float) * 2 * cost_bp / 1e4
+    return register(experiment, variant, pos.abs(), ret_eff, 0.0, (notes + " | " if notes else "") +
+                    f"turnover costs {cost_bp}bp/side")
+
+
 def passes_gate(row):
     """Promotion gate to be allowed a single holdout look (see PROTOCOL.md)."""
     return (row["train_t"] >= 2.0 and row["valid_t"] >= 2.0 and row["valid_sharpe"] >= 0.5
