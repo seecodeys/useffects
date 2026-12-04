@@ -346,3 +346,5 @@ is an opening-print artifact (015). New tests use prior-close information only.
 - [x] 384 Month-end intraday timing on SPX CFD (BACKLOG 166) — spread through the day; last hour not special pre-2023. Dead as a timing refinement.
 - [x] 385 Risk-parity deleveraging after joint stock-bond selloff — dead.
 - [x] 386 Month-start anomaly demand (value−growth ETF spreads) — dead.
+
+- [x] 387 ETF December tax-loss harvesting / January rebound (sector+country YTD terciles) — dead (Dec effect decayed post-2014; Jan reversal has wrong sign).

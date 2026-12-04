@@ -1471,3 +1471,9 @@ open→close. Equal-dollar value−growth spread, open→close, 1bp/side. IWD−
 +0.6 / +0.3 (other days have the same mean, +1.2bp); IWN−IWO first day +1.8 / −0.4. No month-start value bid visible at
 ETF level. Dead. (Related, also seen: Harvey-Mazzoleni-Melone NBER w33554 on calendar/threshold rebalancing = our
 013/253.) Registry: 733.
+
+## 387 — December tax-loss harvesting in YTD-losing sector/country ETFs  ·  2026-12-04
+27 ETFs (9 sector SPDRs + 18 iShares country), YTD terciles ranked at the Dec-10 close, L−W equal weight, 2bp/side.
+V1 Dec pressure (short L−W Dec10→Dec end) train t +0.9 / valid t −0.8 (train +111bp/yr, hit 87%, then +3bp in valid —
+decayed). V2 Jan rebound (long L−W to Jan day 5) −0.3 / −2.0; V3 (to Jan day 10) −0.8 / −2.1: the January "rebound"
+runs the wrong way (YTD losers keep underperforming = cross-asset momentum, not a wash-sale snap-back). **Dead.**
