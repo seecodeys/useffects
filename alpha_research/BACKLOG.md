@@ -353,3 +353,4 @@ is an opening-print artifact (015). New tests use prior-close information only.
 - [x] 390 USD quarter-/year-end funding bid (UUP) — dead, all variants wrong sign (USD weak into Dec year-end; post-hoc flip not promoted).
 - [x] 391 OOS check of USD year-end weakness on 2001-06 HistData — not confirmed (4/6, t +0.7); C2 train t 1.9.
 - [x] 392 Japanese FY/half-year-end yen repatriation (USDJPY) — dead (wrong sign into book close; Apr/Oct outflow t<1).
+- [x] 393 AUD super-fund hedge rebalancing at month-end fix — dead (train t +3.3, valid −0.4: decayed post-2014).

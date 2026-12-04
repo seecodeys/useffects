@@ -1504,3 +1504,9 @@ Y1 short USDJPY last 10 sessions of Mar+Sep: train t −1.0 / valid −1.2 (yen 
 repatriation story). Y2 March only: −1.8 / −0.4. Y3 long USDJPY first 5 sessions of Apr+Oct (new-period foreign
 buying): +0.8 / +0.1. **Dead** — no repatriation bid; if anything Japanese year-end hedging/outflow runs the other way,
 and the new-period outflow effect is too small to trade.
+
+## 393 — Australian super-fund FX-hedge rebalancing into the month-end fix (HistData AUDUSD)  ·  2026-12-04
+pos_AUD = sign(SPY MTD through prior close) on the last US trading day. A1 prior 16:00 → 11:05 NY (spans the London fix):
+train t +3.3 (+18bp, hit 61%, n=156) / valid −0.4 (−2bp, hit 45%, n=95). A2 to 16:00: +2.4 / −1.2. Strong in 2001–14,
+gone in 2015–22 (super funds moved to more dynamic/earlier hedge execution; fix-window flows became widely pre-positioned
+after the 2013–15 FX-fix reforms). **Dead** (valid fails). Same decay pattern as 197/013-FX family.
