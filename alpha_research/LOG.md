@@ -1491,3 +1491,10 @@ specified** — every variant has the WRONG sign: the dollar weakens into quarte
 the next quarter (consistent with foreign holders' quarter-end USD hedge top-ups / repatriation, the opposite of a
 funding-squeeze bid). The reversed year-end rule (short UUP last 5 Dec sessions) would be +1.9 / +3.1 but that is a
 post-hoc sign flip with only 8+8 events and train t < 2, so not promoted; noted for idea generation only.
+
+## 391 — OOS check of 390's "USD weak into year-end" (HistData USDJPY+AUDUSD, pre-UUP 2001-06)  ·  2026-12-04
+Pre-registered flipped rule: short USD basket (−USDJPY, +AUDUSD, 16:00 NY) over the last 5 US sessions of December.
+Confirmatory C1 (2001–06, unseen by 390): +31bp/yr, hit 4/6, t +0.7 — **not confirmed** (needed ≥5/6). C2 all years:
+train t +1.9 (2001–14, +53bp, hit 71%) / valid +2.8 (+73bp, hit 88%), fails the train t≥2 bar. The year-end USD
+softness is real-looking in 2007–22 (and the valid figures overlap 390's UUP data) but the independent early sample does
+not back it, so it stays an observation, not a candidate. **Dead.**
