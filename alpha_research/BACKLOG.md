@@ -361,3 +361,4 @@ is an opening-print artifact (015). New tests use prior-close information only.
 - [x] 397 Bond-closed/equity-open days (SIFMA Columbus/Veterans) — dead.
 - [x] 398 HY mid-month coupon reinvestment (HYG-0.3IEF around the 15th) — dead.
 - [x] 399 CNY pre-holiday cash squeeze / post-holiday rally in FXI — dead.
+- [x] 400 Korea Dec-31 dividend record-date flows (EWY-SPY) — dead.
