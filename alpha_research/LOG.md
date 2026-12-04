@@ -1483,3 +1483,11 @@ Calendar windows, close→close. V1 short SPY Dec trading days 6–12: train t +
 −0.2 / +0.8. V3 long IWM days 13–17 (post-pay redeployment): +2.4 / +0.8 (train +182bp/yr, hit 80%; valid +95bp/yr,
 hit 75% but only 8 obs) — no distribution-week selling at all, and V3 is just the known late-December small-cap
 strength (overlaps 026/327 holiday weeks). **Dead** (V3 fails valid t).
+
+## 390 — Quarter-end / year-end USD funding squeeze (UUP)  ·  2026-12-04
+UUP close→close, 2bp/side. V1 long last 5 sessions of each quarter: train t −1.7 / valid −1.0. V2 long last 5 sessions of
+December: −1.9 / −3.1 (valid −57bp/yr, hit 12%). V3 short first 3 sessions of the new quarter: −1.8 / −1.8. **Dead as
+specified** — every variant has the WRONG sign: the dollar weakens into quarter-/year-end and firms in the first days of
+the next quarter (consistent with foreign holders' quarter-end USD hedge top-ups / repatriation, the opposite of a
+funding-squeeze bid). The reversed year-end rule (short UUP last 5 Dec sessions) would be +1.9 / +3.1 but that is a
+post-hoc sign flip with only 8+8 events and train t < 2, so not promoted; noted for idea generation only.
