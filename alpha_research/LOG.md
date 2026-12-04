@@ -1539,3 +1539,7 @@ credit month-end bid (280/039) has no mid-month counterpart.
 Note: the flow/calendar idea space reachable with the available data (daily ETFs, HistData FX/index 1-min, FRED,
 fiscaldata, EDGAR) now looks saturated. New directions need a new data source (options chains/OI, fund-flow data,
 intraday ETF prints) or a widened universe (single stocks).
+
+## 399 — Chinese New Year liquidity cycle (FXI)  ·  2026-12-04
+L1 short FXI for the 10 sessions before CNY: train t +0.2 / valid −0.1. L2 long FXI for the 10 sessions after CNY: +0.2 / −1.0. L3 the same trade as FXI−SPY: −0.1 / −1.5.
+There are only 10 and 8 events, coin-flip hit rates and no effect. **Dead.**

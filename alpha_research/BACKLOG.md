@@ -360,3 +360,4 @@ is an opening-print artifact (015). New tests use prior-close information only.
 - [x] 396 USO/UNG roll front-running via front-vs-strip spreads (USO-USL, UNG-UNL) — dead.
 - [x] 397 Bond-closed/equity-open days (SIFMA Columbus/Veterans) — dead.
 - [x] 398 HY mid-month coupon reinvestment (HYG-0.3IEF around the 15th) — dead.
+- [x] 399 CNY pre-holiday cash squeeze / post-holiday rally in FXI — dead.
