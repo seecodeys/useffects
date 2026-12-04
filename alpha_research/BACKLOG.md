@@ -348,3 +348,4 @@ is an opening-print artifact (015). New tests use prior-close information only.
 - [x] 386 Month-start anomaly demand (value−growth ETF spreads) — dead.
 
 - [x] 387 ETF December tax-loss harvesting / January rebound (sector+country YTD terciles) — dead (Dec effect decayed post-2014; Jan reversal has wrong sign).
+- [ ] 388 (parked) Japanese NISA/tsumitate monthly purchase dates -> US S&P 500 ETF demand (eMAXIS-type funds). Flows material only since new NISA 2024 = holdout era; no train/valid. Revisit with fund-flow dates if a source appears.
