@@ -1498,3 +1498,9 @@ Confirmatory C1 (2001–06, unseen by 390): +31bp/yr, hit 4/6, t +0.7 — **not 
 train t +1.9 (2001–14, +53bp, hit 71%) / valid +2.8 (+73bp, hit 88%), fails the train t≥2 bar. The year-end USD
 softness is real-looking in 2007–22 (and the valid figures overlap 390's UUP data) but the independent early sample does
 not back it, so it stays an observation, not a candidate. **Dead.**
+
+## 392 — Japanese FY/half-year-end yen repatriation (HistData USDJPY 16:00 NY, 2001-22)  ·  2026-12-04
+Y1 short USDJPY last 10 sessions of Mar+Sep: train t −1.0 / valid −1.2 (yen WEAKENS into book close, opposite of the
+repatriation story). Y2 March only: −1.8 / −0.4. Y3 long USDJPY first 5 sessions of Apr+Oct (new-period foreign
+buying): +0.8 / +0.1. **Dead** — no repatriation bid; if anything Japanese year-end hedging/outflow runs the other way,
+and the new-period outflow effect is too small to trade.
