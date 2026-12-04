@@ -1510,3 +1510,9 @@ pos_AUD = sign(SPY MTD through prior close) on the last US trading day. A1 prior
 train t +3.3 (+18bp, hit 61%, n=156) / valid −0.4 (−2bp, hit 45%, n=95). A2 to 16:00: +2.4 / −1.2. Strong in 2001–14,
 gone in 2015–22 (super funds moved to more dynamic/earlier hedge execution; fix-window flows became widely pre-positioned
 after the 2013–15 FX-fix reforms). **Dead** (valid fails). Same decay pattern as 197/013-FX family.
+
+## 394 — Muni summer reinvestment technicals (MUB − IEF, 2007-22)  ·  2026-12-04
+M1 long MUB−IEF around Jun 1/Jul 1/Aug 1 (−2..+3 sessions): train t −1.7 / valid −1.4. M2 all of Jun+Jul: −1.9 / −2.3.
+M3 short MUB−IEF in October: −0.3 / −2.2. **Dead — wrong sign everywhere**: MUB lags IEF in the summer reinvestment
+season (summer Treasury rallies run ahead of munis, and MUB, an ETF, sees no direct coupon reinvestment) and beats it
+in October. Muni seasonal "technicals" do not reach the ETF spread in a tradable way.
