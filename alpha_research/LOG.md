@@ -1552,3 +1552,6 @@ date anyway.
 ## 401 — Japan dividend-reinvestment futures pre-buy on the last cum day (EWJ − SPY, Mar/Sep)  ·  2026-12-04
 J1 long for US sessions bwd 3-5 (the cum-date window): train t +0.7 / valid t +0.0. J2 short for the last 2 sessions (ex-date reversal): +0.2 / **+2.5** (+38bp/event).
 J2 fails the gate on train. The valid strength is 2015-22 only and conflicts with 028's long-last-day result, so it is not a stable effect. **Dead.**
+
+## 402 — Australian fiscal-year end: June tax-loss selling, July super inflows (EWA − SPY)  ·  2026-12-04
+A1 short for the last 7 June sessions: train t −0.5 / valid t −0.9. A2 long for the first 7 July sessions: −0.1 / −2.1 (1 of 8 valid years positive). **Dead**, with the wrong sign.
