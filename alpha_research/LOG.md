@@ -1516,3 +1516,8 @@ M1 long MUB−IEF around Jun 1/Jul 1/Aug 1 (−2..+3 sessions): train t −1.7 /
 M3 short MUB−IEF in October: −0.3 / −2.2. **Dead — wrong sign everywhere**: MUB lags IEF in the summer reinvestment
 season (summer Treasury rallies run ahead of munis, and MUB, an ETF, sees no direct coupon reinvestment) and beats it
 in October. Muni seasonal "technicals" do not reach the ETF spread in a tradable way.
+
+## 395 — COMEX gold first-notice-day roll pressure (GLD)  ·  2026-12-04
+Hypothesis: spec longs rolling the active gold contract out ahead of FND soften GLD into FND, and it recovers afterwards. GLD close→close, 2bp/side.
+G1 short GLD for the last 5 sessions before FND months: train t −1.8, valid t +0.1. G2 long GLD for the first 3 sessions of delivery months: −0.3 / +1.4.
+G3 short GLD for the last 5 sessions of Nov: −1.1 / +2.0. The train and valid signs disagree, so this is unstable, with no roll footprint in spot gold. **Dead.**

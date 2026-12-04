@@ -355,3 +355,5 @@ is an opening-print artifact (015). New tests use prior-close information only.
 - [x] 392 Japanese FY/half-year-end yen repatriation (USDJPY) — dead (wrong sign into book close; Apr/Oct outflow t<1).
 - [x] 393 AUD super-fund hedge rebalancing at month-end fix — dead (train t +3.3, valid −0.4: decayed post-2014).
 - [x] 394 Muni summer reinvestment (MUB-IEF Jun/Jul/Aug 1) — dead, wrong sign.
+
+- [x] 395 COMEX gold FND roll pressure on GLD — dead (train/valid signs disagree).
