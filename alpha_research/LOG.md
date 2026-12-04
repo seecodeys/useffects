@@ -1527,3 +1527,8 @@ Trades were short USO−USL and short UNG−UNL over business-day windows in eac
 R1 USO bdays 1-5: train t −0.1, valid t −1.8. R2 USO bdays 6-9: −2.2 / −0.4. R3 UNG bdays 4-8: +0.0 / −0.9. R4 UNG bdays 9-12: −3.2 / −0.6.
 Before costs some monthly windows are positive, but none survive the thin-spread costs, and the signs are unstable. **Dead.** The documented 2008-10 front-running
 effect does not show up at ETF level after costs.
+
+## 397 — Bond-market-closed / equity-open days (Columbus, Veterans Day)  ·  2026-12-04
+On these days SIFMA closes the cash Treasury market while the NYSE trades, so bond-side rebalancing and hedging flows are missing. SPY/IWM close→close, 2bp/side.
+B1 long SPY that day: train t +0.7 / valid −0.4. B2 short SPY the next day: −0.2 / +1.5. B3 long IWM that day: +1.0 / −0.0.
+Only about 2 events a year, there is no consistent sign, and the train effect (+44bp/day) disappears after 2015. **Dead.**
