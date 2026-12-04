@@ -1521,3 +1521,9 @@ in October. Muni seasonal "technicals" do not reach the ETF spread in a tradable
 Hypothesis: spec longs rolling the active gold contract out ahead of FND soften GLD into FND, and it recovers afterwards. GLD close→close, 2bp/side.
 G1 short GLD for the last 5 sessions before FND months: train t −1.8, valid t +0.1. G2 long GLD for the first 3 sessions of delivery months: −0.3 / +1.4.
 G3 short GLD for the last 5 sessions of Nov: −1.1 / +2.0. The train and valid signs disagree, so this is unstable, with no roll footprint in spot gold. **Dead.**
+
+## 396 — Front-running the USO/UNG roll, front-month fund vs its 12-month strip (Mou 2011)  ·  2026-12-04
+Trades were short USO−USL and short UNG−UNL over business-day windows in each month: before the roll and during it. Close→close, 5bp/side.
+R1 USO bdays 1-5: train t −0.1, valid t −1.8. R2 USO bdays 6-9: −2.2 / −0.4. R3 UNG bdays 4-8: +0.0 / −0.9. R4 UNG bdays 9-12: −3.2 / −0.6.
+Before costs some monthly windows are positive, but none survive the thin-spread costs, and the signs are unstable. **Dead.** The documented 2008-10 front-running
+effect does not show up at ETF level after costs.

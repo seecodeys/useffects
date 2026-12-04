@@ -357,3 +357,4 @@ is an opening-print artifact (015). New tests use prior-close information only.
 - [x] 394 Muni summer reinvestment (MUB-IEF Jun/Jul/Aug 1) — dead, wrong sign.
 
 - [x] 395 COMEX gold FND roll pressure on GLD — dead (train/valid signs disagree).
+- [x] 396 USO/UNG roll front-running via front-vs-strip spreads (USO-USL, UNG-UNL) — dead.
