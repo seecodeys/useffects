@@ -1555,3 +1555,7 @@ J2 fails the gate on train. The valid strength is 2015-22 only and conflicts wit
 
 ## 402 — Australian fiscal-year end: June tax-loss selling, July super inflows (EWA − SPY)  ·  2026-12-04
 A1 short for the last 7 June sessions: train t −0.5 / valid t −0.9. A2 long for the first 7 July sessions: −0.1 / −2.1 (1 of 8 valid years positive). **Dead**, with the wrong sign.
+
+## 403 — Foreign tax-wrapper deadlines: Canada RRSP season (Feb), UK ISA season (late Mar to Apr 5)  ·  2026-12-04
+C1 long EWC−SPY for the last 10 Feb sessions: train t +0.5 / valid t −0.7. U1 long EWU−SPY from late Mar to early Apr: +1.2 / −0.5. The train sign was right, but
+both vanish after 2015. **Dead.**

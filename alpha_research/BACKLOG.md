@@ -364,3 +364,4 @@ is an opening-print artifact (015). New tests use prior-close information only.
 - [x] 400 Korea Dec-31 dividend record-date flows (EWY-SPY) — dead.
 - [x] 401 Japan div-reinvestment cum-date pre-buy / ex-date reversal (EWJ-SPY) — dead (J2 valid-only).
 - [x] 402 Australia FY-end (EWA-SPY June/July) — dead.
+- [x] 403 RRSP (EWC) / ISA (EWU) contribution-deadline seasons — dead.
