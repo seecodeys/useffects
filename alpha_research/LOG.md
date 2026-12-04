@@ -1559,3 +1559,7 @@ A1 short for the last 7 June sessions: train t −0.5 / valid t −0.9. A2 long 
 ## 403 — Foreign tax-wrapper deadlines: Canada RRSP season (Feb), UK ISA season (late Mar to Apr 5)  ·  2026-12-04
 C1 long EWC−SPY for the last 10 Feb sessions: train t +0.5 / valid t −0.7. U1 long EWU−SPY from late Mar to early Apr: +1.2 / −0.5. The train sign was right, but
 both vanish after 2015. **Dead.**
+
+## 404 — European dividend-season FX repatriation (short FXE/FXB, Apr 15 to May 31)  ·  2026-12-04
+E1 short FXE over Apr15-May31: train t −0.4 / valid t −1.6. B1 short FXB: −1.2 / −0.7. E2 short FXE in May: +0.7 / −0.8. **Dead.** There is no visible seasonal
+EUR/GBP selling from dividend repatriation.
