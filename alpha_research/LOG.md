@@ -1548,3 +1548,7 @@ There are only 10 and 8 events, coin-flip hit rates and no effect. **Dead.**
 K1 long for the last 7 Dec sessions: train t +1.1 (12 of 14 years up, +123bp) / valid t +0.1 (+36bp, 5 of 8). K2 short for the first 5 Jan sessions: −1.0 / −0.9.
 The right sign in December, but it is too weak and fades after 2015. The January unwind is absent. **Dead.** The 2023-24 reform has since removed the Dec-31 record
 date anyway.
+
+## 401 — Japan dividend-reinvestment futures pre-buy on the last cum day (EWJ − SPY, Mar/Sep)  ·  2026-12-04
+J1 long for US sessions bwd 3-5 (the cum-date window): train t +0.7 / valid t +0.0. J2 short for the last 2 sessions (ex-date reversal): +0.2 / **+2.5** (+38bp/event).
+J2 fails the gate on train. The valid strength is 2015-22 only and conflicts with 028's long-last-day result, so it is not a stable effect. **Dead.**
