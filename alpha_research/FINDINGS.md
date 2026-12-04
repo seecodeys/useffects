@@ -33,3 +33,7 @@
 - 2026-11-21 (371/375): the month-end bond bid is a move in the Treasury curve itself — zero-coupon STRIPS (not in the
   Aggregate) get the same bid per unit of duration, and ZN/ZB futures carry ~the same bid per unit of rate risk as IEF/TLT
   (ZN valid +19bp/event, t 3.0) → futures are a cheap, leverageable implementation.
+- 2026-12-04 (405/406): cost-convention fix. lib.register charges the round trip on every held day, so multi-day windows
+  now use lib.register_turnover. An audit of all 778 earlier rows found one multi-day result that changes: 391 C2 (short USD basket, last 5 Dec
+  sessions) is a mechanical gate pass (train t 2.01 / valid t 2.95). It is **ineligible** (post-hoc sign flip of 390, and its pre-registered
+  2001-06 check failed). Watch item only; no holdout look. All other verdicts are unchanged.
