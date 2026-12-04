@@ -1573,5 +1573,5 @@ the registry as a code error, not real tests, and re-registered correctly.
 Result: **no gate pass; every verdict stands.** The best rows still fail:
 389 V3 long IWM Dec days 13-17 (train t +2.46 / valid t +0.89); 401 J2 short EWJ−SPY last 2 Mar/Sep sessions (+0.30 / +2.62); 395 G3 short GLD late Nov (−0.98 / +2.23).
 New `lib.register_turnover()` (round trip charged at window entry) is to be used for all future multi-day window tests.
-Earlier experiments (before 387) mostly used backtest_weights or pre-netted per-event series; the 280-era month-end tests used
-3-session windows with 0.5bp, so their overstatement was small, and none of their verdicts hinge on cost.
+Not yet audited: experiments before 387 that passed multi-day windows to lib.register. Their costs would be overstated the same
+way, mattering most for long windows at ≥1bp/side. A follow-up audit (406) is queued.
