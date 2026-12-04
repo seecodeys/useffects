@@ -1532,3 +1532,10 @@ effect does not show up at ETF level after costs.
 On these days SIFMA closes the cash Treasury market while the NYSE trades, so bond-side rebalancing and hedging flows are missing. SPY/IWM close→close, 2bp/side.
 B1 long SPY that day: train t +0.7 / valid −0.4. B2 short SPY the next day: −0.2 / +1.5. B3 long IWM that day: +1.0 / −0.0.
 Only about 2 events a year, there is no consistent sign, and the train effect (+44bp/day) disappears after 2015. **Dead.**
+
+## 398 — High-yield mid-month (15th) coupon reinvestment (HYG − 0.3·IEF)  ·  2026-12-04
+H1 long for the first 3 sessions on/after the 15th: train t −1.5 / valid −0.8. H2 long for the 2 sessions before the 15th: +0.7 / −2.4. **Dead.** The
+credit month-end bid (280/039) has no mid-month counterpart.
+Note: the flow/calendar idea space reachable with the available data (daily ETFs, HistData FX/index 1-min, FRED,
+fiscaldata, EDGAR) now looks saturated. New directions need a new data source (options chains/OI, fund-flow data,
+intraday ETF prints) or a widened universe (single stocks).
