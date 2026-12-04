@@ -367,4 +367,5 @@ is an opening-print artifact (015). New tests use prior-close information only.
 - [x] 403 RRSP (EWC) / ISA (EWU) contribution-deadline seasons — dead.
 - [x] 404 European dividend-season FX repatriation (FXE/FXB) — dead.
 - [x] 405 Turnover-cost re-score of 389-404 (lib.register_turnover added) — no change in verdicts.
-- [ ] 406 Audit pre-387 experiments that passed multi-day windows to lib.register (daily-cost overstatement); re-score with register_turnover where cost could flip a verdict.
+- [x] 406 Audit pre-387 experiments that passed multi-day windows to lib.register (daily-cost overstatement); re-score with register_turnover where cost could flip a verdict.
+  -> done: only 391 C2 affected (mechanical gate pass, ineligible: post-hoc flip, C1 failed). Watch item.

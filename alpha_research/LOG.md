@@ -1575,3 +1575,15 @@ Result: **no gate pass; every verdict stands.** The best rows still fail:
 New `lib.register_turnover()` (round trip charged at window entry) is to be used for all future multi-day window tests.
 Not yet audited: experiments before 387 that passed multi-day windows to lib.register. Their costs would be overstated the same
 way, mattering most for long windows at ≥1bp/side. A follow-up audit (406) is queued.
+
+## 406 — Audit of the daily-cost convention across all earlier registry rows  ·  2026-12-04
+As an upper bound I added back the full daily cost from the registry stats. Rows that fail the gate even at zero cost cannot be rescued by any cost convention.
+Only 10 rows pass at zero cost but fail at cost. Nine are one-day/intraday trades (004 ADR catch-up, 012, 031, 329, 335), where daily charging
+is correct. The only multi-day one is **391 C2** (short USD basket over the last 5 Dec sessions, 2001-22). With turnover costs (lib.register_turnover, 1bp
+round trip per event) it scores train t **+2.01** / valid t +2.95 / valid Sharpe 1.04 / +14.5bp per trade, a **mechanical gate pass**.
+**Not taken to holdout:** (1) the rule is a post-hoc sign flip of 390's failed hypothesis, and its train (2007-14) and valid windows overlap
+the UUP data that suggested the flip. PROTOCOL forbids post-hoc sign flips. (2) 391's pre-registered confirmatory test was C1 on independent
+2001-06 data, and it failed (4/6, t +0.7). C2 was registered as descriptive only. (3) The gate pass appears only after a third choice
+(cost convention) and sits exactly at the threshold. (4) The holdout holds 3 Decembers, too few to decide anything.
+Status: **weak / ineligible.** It is a candidate for passive paper tracking only: add it to the paper ledger as a watch item, not a trade.
+Audit complete: no other verdict in the registry depends on the cost convention.
