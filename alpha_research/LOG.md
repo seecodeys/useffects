@@ -1477,3 +1477,9 @@ ETF level. Dead. (Related, also seen: Harvey-Mazzoleni-Melone NBER w33554 on cal
 V1 Dec pressure (short L−W Dec10→Dec end) train t +0.9 / valid t −0.8 (train +111bp/yr, hit 87%, then +3bp in valid —
 decayed). V2 Jan rebound (long L−W to Jan day 5) −0.3 / −2.0; V3 (to Jan day 10) −0.8 / −2.1: the January "rebound"
 runs the wrong way (YTD losers keep underperforming = cross-asset momentum, not a wash-sale snap-back). **Dead.**
+
+## 389 — Mid-December mutual-fund capital-gains distributions  ·  2026-12-04
+Calendar windows, close→close. V1 short SPY Dec trading days 6–12: train t +0.0 / valid +0.3. V2 short IWM days 6–12:
+−0.2 / +0.8. V3 long IWM days 13–17 (post-pay redeployment): +2.4 / +0.8 (train +182bp/yr, hit 80%; valid +95bp/yr,
+hit 75% but only 8 obs) — no distribution-week selling at all, and V3 is just the known late-December small-cap
+strength (overlaps 026/327 holiday weeks). **Dead** (V3 fails valid t).
