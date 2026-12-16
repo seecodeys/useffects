@@ -1594,3 +1594,12 @@ rebalancing/flows (082/154/186/255/336), the LETF close (121), and MSCI/internat
 blocked, so they go to the backlog as 408 and 409:
 single-stock LETF rebalancing needs single-stock approval and only has data from ~2022, and ETF primary flows need a shares-outstanding source.
 No new testable variants, so nothing was registered.
+
+## 410 — Second OpenAlex sweep: pension/TDF rebalancing, Treasury auctions, dealer gamma  ·  2026-12-16
+Four queries, 2021+. Every testable hit maps to work already done:
+- Harvey et al. 2025 "Unintended Consequences of Rebalancing" (NBER w33554) is covered by 013 and 127.
+- NY Fed SR 1188 on intraday pressure around Treasury auctions is covered by 133, 134 and 331.
+- Baltussen et al. "Hedging demand and intraday momentum" is covered by 007b, 212, 288 and 334.
+- Target-date fund rebalancing is covered by 213 and 379.
+- The gamma/GEX papers need options open-interest data, which we don't have.
+No new variants. With free daily data, the flow-idea space is exhausted.
