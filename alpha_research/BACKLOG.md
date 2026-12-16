@@ -99,7 +99,7 @@
 - [x] 288-290 Intraday momentum / LETF pre-positioning / EOD reversal on SPX 1-min — tiny or dead.
 - [ ] 288b (skip) Same intraday timing study for the bond bid using HistData? (no Treasury series on HistData) — skip unless a source appears.
 - [x] 295 Replicate 287 (month-end intraday timing) on Nasdaq-100 CFD (HistData NSXUSD, downloading) — descriptive.
-- [ ] 183 Retry OpenAlex/Semantic Scholar later (rate limits) for flow papers; Crossref with targeted titles.: web-fetch NBER working-paper search pages (nber.org/papers?q=...) for 'rebalancing',
+- [x] 183 Retry OpenAlex/Semantic Scholar later (rate limits) for flow papers; Crossref with targeted titles.: web-fetch NBER working-paper search pages (nber.org/papers?q=...) for 'rebalancing', → DONE 2026-12-16: OpenAlex reachable; see LOG 407.
       'price pressure', 'flows' — empirical asset-pricing papers with daily-testable rules.
 - [x] 179 Month-end rule applied to QQQ-vs-TLT and IWM-vs-TLT pairs with the vol filter (168) — robustness only if cheap.
 - [x] 167 Month-end flow in *credit* — dead: HYG−IEF spread on the last day by stock-bond gap (balanced funds' credit sleeve)?
@@ -369,3 +369,9 @@ is an opening-print artifact (015). New tests use prior-close information only.
 - [x] 405 Turnover-cost re-score of 389-404 (lib.register_turnover added) — no change in verdicts.
 - [x] 406 Audit pre-387 experiments that passed multi-day windows to lib.register (daily-cost overstatement); re-score with register_turnover where cost could flip a verdict.
   -> done: only 391 C2 affected (mechanical gate pass, ineligible: post-hoc flip, C1 failed). Watch item.
+- [ ] 408 [paper 10.2139/ssrn.7383378 'Rebalancing, Frictional Costs, and Returns to Levered Single-stock ETFs', 2026]
+      single-stock LETF (TSLL/NVDL/etc.) close rebalancing → underlying last-hour push / next-open reversal. Needs single-stock
+      approval + only ~2022+ data (no train window) → descriptive only. BLOCKED on user.
+- [ ] 409 [paper 10.2139/ssrn.7517178 'ETF Flows and Stock Market Dynamics', 2026] ETF primary-market flows → returns.
+      Needs daily shares-outstanding history (not in Yahoo). BLOCKED on a flow data source.
+

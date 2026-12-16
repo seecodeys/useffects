@@ -1587,3 +1587,10 @@ the UUP data that suggested the flip. PROTOCOL forbids post-hoc sign flips. (2) 
 (cost convention) and sits exactly at the threshold. (4) The holdout holds 3 Decembers, too few to decide anything.
 Status: **weak / ineligible.** It is a candidate for passive paper tracking only: add it to the paper ledger as a watch item, not a trade.
 Audit complete: no other verdict in the registry depends on the cost convention.
+
+## 407 — Paper-sourcing retry (backlog 183)  ·  2026-12-16
+OpenAlex works again: I searched "ETF rebalancing flows return predictability" for 2022+. Most hits overlap ideas already tested: VIX-ETP
+rebalancing/flows (082/154/186/255/336), the LETF close (121), and MSCI/international index rebalancing (178). Two are new and both are
+blocked, so they go to the backlog as 408 and 409:
+single-stock LETF rebalancing needs single-stock approval and only has data from ~2022, and ETF primary flows need a shares-outstanding source.
+No new testable variants, so nothing was registered.
